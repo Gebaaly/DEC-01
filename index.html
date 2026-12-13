@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>متطلبات هاكاثون الذكاء الاصطناعي في المالية العامة</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Montserrat:wght@500;600;700;800&display=swap');
+        
+        * { box-sizing: border-box; }
+        body { 
+            font-family: 'Cairo', 'Montserrat', sans-serif; 
+            direction: rtl; 
+            line-height: 1.7; 
+            color: #1a1a2e;
+            max-width: 900px; 
+            margin: 0 auto; 
+            padding: 40px 20px;
+            background: white;
+        }
+        h1 { 
+            color: #0f172a; 
+            border-bottom: 3px solid #2563eb; 
+            padding-bottom: 10px; 
+            font-size: 2.2em;
+            margin-top: 40px;
+        }
+        h2 { 
+            color: #1e293b; 
+            border-bottom: 2px solid #3b82f6; 
+            padding-bottom: 8px; 
+            font-size: 1.6em;
+            margin-top: 35px;
+        }
+        h3 { 
+            color: #334155; 
+            font-size: 1.3em;
+            margin-top: 25px;
+        }
+        h4 { 
+            color: #475569; 
+            font-size: 1.1em;
+            margin-top: 20px;
+        }
+        p { margin: 12px 0; text-align: justify; }
+        ul, ol { margin: 12px 0; padding-right: 30px; }
+        li { margin: 8px 0; }
+        code { 
+            background: #f1f5f9; 
+            padding: 2px 6px; 
+            border-radius: 4px; 
+            font-family: 'Monospace', monospace;
+            font-size: 0.9em;
+        }
+        pre { 
+            background: #0f172a; 
+            color: #e2e8f0; 
+            padding: 16px; 
+            border-radius: 8px; 
+            overflow-x: auto;
+            font-family: 'Monospace', monospace;
+            font-size: 0.85em;
+            line-height: 1.5;
+        }
+        pre code { background: none; padding: 0; color: inherit; }
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            margin: 20px 0; 
+            font-size: 0.9em;
+        }
+        th, td { 
+            border: 1px solid #cbd5e1; 
+            padding: 10px 12px; 
+            text-align: right;
+        }
+        th { 
+            background: #2563eb; 
+            color: white; 
+            font-weight: 700;
+        }
+        tr:nth-child(even) { background: #f8fafc; }
+        blockquote { 
+            border-right: 4px solid #2563eb; 
+            padding-right: 16px; 
+            margin: 20px 0; 
+            color: #475569; 
+            font-style: italic;
+            background: #f0f9ff;
+            padding: 12px 16px;
+            border-radius: 0 8px 8px 0;
+        }
+        hr { 
+            border: none; 
+            border-top: 2px solid #e2e8f0; 
+            margin: 40px 0; 
+        }
+        .checkbox { 
+            display: inline-block; 
+            width: 20px; 
+            height: 20px; 
+            border: 2px solid #2563eb; 
+            border-radius: 4px; 
+            margin-left: 8px;
+            vertical-align: middle;
+        }
+        .header-info { 
+            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%); 
+            color: white; 
+            padding: 30px; 
+            border-radius: 12px; 
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .header-info h1 { color: white; border: none; margin: 0; font-size: 2em; }
+        .header-info p { color: #dbeafe; margin: 10px 0 0; }
+        .footer { 
+            text-align: center; 
+            color: #94a3b8; 
+            margin-top: 50px; 
+            padding-top: 20px; 
+            border-top: 1px solid #e2e8f0;
+            font-size: 0.9em;
+        }
+        @page {
+            margin: 2cm;
+            @bottom-center { content: counter(page); font-family: 'Cairo'; }
+        }
+        .page-break { page-break-before: always; }
+        @media print {
+            body { padding: 0; max-width: none; }
+            .header-info { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header-info">
+        <h1>متطلبات ومسار عمل</h1>
+        <p>هاكاثون الذكاء الاصطناعي في المالية العامة (DEC-03)</p>
+        <p>هاكاثون تأثير - هيئة تنمية صناعة تكنولوجيا المعلومات (ITIDA)</p>
+    </div>
+    
+    <hr>
+
+    <h2>1. نبذة عن المسار</h2>
+    <p><strong>هاكاثون الذكاء الاصطناعي في المالية العامة</strong> هو أحد مسارات هاكاثون تأثير (Impact Hackathon) الذي تنظمه هيئة تنمية صناعة تكنولوجيا المعلومات (ITIDA). يهدف هذا المسار إلى تطوير حلول مبتكرة تعتمد على الذكاء الاصطناعي لتحسين وتعزيز إدارة المالية العامة في مصر.</p>
+
+    <h2>2. المحاور الرئيسية للتحدي</h2>
+
+    <h3>2.1 التنبؤ بالإيرادات والمصروفات</h3>
+    <ul>
+        <li>نماذج تعلم آلي للتنبؤ بتحصيل الضرائب والجمارك</li>
+        <li>التنبؤ بالإنفاق الحكومي وتحسين الميزانية</li>
+        <li>اكتشاف الأنماط الموسمية والاتجاهات المالية</li>
+    </ul>
+
+    <h3>2.2 كشف الاحتيال والمخالفات المالية</h3>
+    <ul>
+        <li>أنظمة كشف الشذوذ (Anomaly Detection) في المعاملات المالية</li>
+        <li>كشف التهرب الضريبي والجمركي باستخدام الذكاء الاصطناعي</li>
+        <li>تحليل الشبكات لاكتشاف حلقات الفساد المالي</li>
+    </ul>
+
+    <h3>2.3 أتمتة العمليات المالية</h3>
+    <ul>
+        <li>معالجة المستندات المالية باستخدام NLP و OCR</li>
+        <li>أتمتة المراجعة والتدقيق المالي</li>
+        <li>تصنيف وتصنيف المعاملات المالية تلقائياً</li>
+    </ul>
+
+    <h3>2.4 دعم اتخاذ القرار المالي</h3>
+    <ul>
+        <li>لوحات معلومات ذكية (Smart Dashboards) لصناع القرار</li>
+        <li>محاكاة السياسات المالية وتقييم الأثر</li>
+        <li>تحسين تخصيص الموارد والموازنة</li>
+    </ul>
+
+    <h3>2.5 الشفافية والمساءلة</h3>
+    <ul>
+        <li>منصات تتبع الإنفاق العام مفتوحة للجمهور</li>
+        <li>تحليل العقود والمناقصات الحكومية</li>
+        <li>مؤشرات أداء مالية في الوقت الفعلي</li>
+    </ul>
+
+    <h2>3. المتطلبات التقنية</h2>
+
+    <h3>3.1 تقنيات الذكاء الاصطناعي المطلوبة</h3>
+    <table>
+        <thead>
+            <tr><th>المجال</th><th>التقنيات المقترحة</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>تعلم الآلة</td><td>Scikit-learn, XGBoost, LightGBM, CatBoost</td></tr>
+            <tr><td>التعلم العميق</td><td>TensorFlow, PyTorch, Keras</td></tr>
+            <tr><td>معالجة اللغة الطبيعية</td><td>Transformers (BERT, GPT), spaCy, NLTK</td></tr>
+            <tr><td>رؤية الحاسوب</td><td>OpenCV, YOLO, Detectron2 (للمستندات)</td></tr>
+            <tr><td>تحليل السلاسل الزمنية</td><td>Prophet, ARIMA, LSTM, Transformers</td></tr>
+            <tr><td>كشف الشذوذ</td><td>Isolation Forest, Autoencoders, One-Class SVM</td></tr>
+        </tbody>
+    </table>
+
+    <h3>3.2 متطلبات البيانات</h3>
+    <ul>
+        <li><strong>البيانات المتاحة</strong>: سيتم توفير مجموعات بيانات تدريبية (إن وجدت) من قبل المنظمين</li>
+        <li><strong>البيانات المفتوحة</strong>: استخدام بوابات البيانات المفتوحة المصرية (data.gov.eg)</li>
+        <li><strong>الخصوصية</strong>: الالتزام بقانون حماية البيانات الشخصية المصري (قانون 151 لسنة 2020)</li>
+        <li><strong>الأمان</strong>: عدم استخدام بيانات حقيقية حساسة - استخدام بيانات مصطنعة أو مجهولة الهوية</li>
+    </ul>
+
+    <h3>3.3 متطلبات النشر والتشغيل</h3>
+    <ul>
+        <li><strong>الحاويات</strong>: Docker لتغليف الحل</li>
+        <li><strong>السحابة</strong>: النشر على AWS, Azure, GCP أو السحابة الحكومية المصرية</li>
+        <li><strong>APIs</strong>: توفير RESTful APIs أو GraphQL endpoints</li>
+        <li><strong>التوثيق</strong>: Swagger/OpenAPI documentation</li>
+        <li><strong>المراقبة</strong>: Logs, Metrics, Health checks</li>
+    </ul>
+
+    <h2>4. متطلبات التسليم (Deliverables)</h2>
+
+    <h3>4.1 التسليمات الإلزامية</h3>
+    <ol>
+        <li><strong>كود المصدر</strong> - مستودع Git (GitHub/GitLab) مع README شامل</li>
+        <li><strong>نموذج مدرب</strong> - ملفات النموذج (model weights, checkpoints)</li>
+        <li><strong>API عاملة</strong> - نقطة نهاية قابلة للاختبار</li>
+        <li><strong>التوثيق التقني</strong> - Architecture, Data Flow, API Docs</li>
+        <li><strong>عرض تقديمي</strong> - Pitch Deck (10-15 شريحة)</li>
+        <li><strong>فيديو توضيحي</strong> - 3-5 دقائق يوضح الحل وعمله</li>
+    </ol>
+
+    <h3>4.2 التسليمات الاختيارية (تعزز فرص الفوز)</h3>
+    <ul>
+        <li>واجهة مستخدم (Web/App) للتفاعل مع الحل</li>
+        <li>تقارير تقييم الأداء (Metrics, Confusion Matrix, ROC curves)</li>
+        <li>خطة النشر والتوسع (Deployment &amp; Scaling Plan)</li>
+        <li>تحليل التكلفة والعائد (Cost-Benefit Analysis)</li>
+        <li>خطة الاستدامة والصيانة</li>
+    </ul>
+
+    <h2>5. معايير التقييم</h2>
+    <table>
+        <thead>
+            <tr><th>المعيار</th><th>الوزن</th><th>التفاصيل</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>الابتكار والأصالة</td><td>25%</td><td>حداثة الفكرة، التميز عن الحلول الموجودة</td></tr>
+            <tr><td>التأثير الاجتماعي والاقتصادي</td><td>25%</td><td>مدى حل المشكلة الحقيقية، قابلية التوسع</td></tr>
+            <tr><td>الجودة التقنية</td><td>20%</td><td>دقة النموذج، هندسة الكود، أفضل الممارسات</td></tr>
+            <tr><td>القابلية للتطبيق والنشر</td><td>15%</td><td>جاهزية الإنتاج، سهولة التكامل</td></tr>
+            <tr><td>العرض والتواصل</td><td>15%</td><td>وضوح الفكرة، جودة العرض التقديمي والفيديو</td></tr>
+        </tbody>
+    </table>
+
+    <h2>6. خطة العمل المقترحة (How to Work)</h2>
+
+    <h3>المرحلة 1: البحث والتخطيط (أسبوع 1)</h3>
+    <pre>☐ فهم المشكلة بعمق - قراءة تقارير وزارة المالية، الجهاز المركزي للمحاسبات
+☐ مراجعة الحلول الموجودة عالمياً ومحلياً
+☐ تحديد نطاق الحل (Scope) - مشكلة واحدة محددة قابلة للحل
+☐ تشكيل الفريق وتوزيع الأدوار
+☐ إعداد Project Plan مع Milestones واضحة</pre>
+
+    <h3>المرحلة 2: جمع البيانات وإعدادها (أسبوع 1-2)</h3>
+    <pre>☐ تحديد مصادر البيانات المطلوبة
+☐ الحصول على البيانات (من المنظمين، بوابات مفتوحة، بيانات مصطنعة)
+☐ تنظيف البيانات ومعالجتها (Data Cleaning, Preprocessing)
+☐ استكشاف البيانات (EDA) - فهم التوزيعات، القيم المفقودة، outliers
+☐ هندسة الميزات (Feature Engineering)
+☐ تقسيم البيانات (Train/Validation/Test)</pre>
+
+    <h3>المرحلة 3: تطوير النموذج (أسبوع 2-3)</h3>
+    <pre>☐ اختيار خوارزميات أساسية (Baseline Models)
+☐ تجربة نماذج متعددة ومقارنة الأداء
+☐ ضبط المعاملات الفائقة (Hyperparameter Tuning)
+☐ التحقق من التحيز والإنصاف (Bias &amp; Fairness Check)
+☐ تفسير النموذج (Explainability - SHAP, LIME)
+☐ توثيق التجارب (MLflow, Weights &amp; Biases)</pre>
+
+    <h3>المرحلة 4: بناء التطبيق وAPI (أسبوع 3-4)</h3>
+    <pre>☐ تصميم بنية النظام (Architecture Design)
+☐ تطوير API باستخدام FastAPI/Flask/Django
+☐ تغليف النموذج في Docker Container
+☐ بناء واجهة مستخدم بسيطة (Streamlit, Gradio, React)
+☐ اختبارات التكامل (Integration Tests)
+☐ توثيق API (Swagger/OpenAPI)</pre>
+
+    <h3>المرحلة 5: الاختبار والتحسين (أسبوع 4)</h3>
+    <pre>☐ اختبار الضغط (Load Testing)
+☐ اختبار الأمان (Security Testing)
+☐ تحسين الأداء (Performance Optimization)
+☐ مراجعة الكود (Code Review)
+☐ إصلاح الأخطاء (Bug Fixes)</pre>
+
+    <h3>المرحلة 6: التوثيق والعرض (أسبوع 4-5)</h3>
+    <pre>☐ كتابة README شامل
+☐ إعداد العرض التقديمي (Pitch Deck)
+☐ تسجيل الفيديو التوضيحي
+☐ إعداد Demo حي للجنة التحكيم
+☐ مراجعة جميع التسليمات مقابل قائمة التحقق</pre>
+
+    <h2>7. الأدوار المقترحة في الفريق</h2>
+    <table>
+        <thead>
+            <tr><th>الدور</th><th>المسؤوليات</th><th>المهارات المطلوبة</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>قائد الفريق / منتج</td><td>إدارة المشروع، التواصل مع المنظمين، عرض الحل</td><td>إدارة مشاريع، تواصل، فهم المجال المالي</td></tr>
+            <tr><td>مهندس بيانات</td><td>جمع البيانات، تنظيفها، هندسة الميزات، خطوط أنابيب البيانات</td><td>Python, SQL, Pandas, Airflow, Spark</td></tr>
+            <tr><td>عالم بيانات / باحث ذكاء اصطناعي</td><td>تصميم النماذج، التدريب، الضبط، التقييم</td><td>ML/DL, PyTorch/TensorFlow, Statistics</td></tr>
+            <tr><td>مهندس تعلم آلي (ML Engineer)</td><td>نشر النماذج، APIs، Docker، CI/CD، المراقبة</td><td>Docker, Kubernetes, FastAPI, MLOps</td></tr>
+            <tr><td>مطور واجهات أمامية (اختياري)</td><td>واجهة المستخدم، تصورات البيانات</td><td>React/Vue, D3.js, Chart.js, Streamlit</td></tr>
+            <tr><td>خبير مجال مالي (اختياري)</td><td>التحقق من صحة الحل مالياً، المتطلبات التنظيمية</td><td>مالية عامة، ضرائب، موازنة، تدقيق</td></tr>
+        </tbody>
+    </table>
+
+    <h2>8. موارد ومراجع مفيدة</h2>
+
+    <h3>8.1 بوابات البيانات المصرية</h3>
+    <ul>
+        <li><a href="https://data.gov.eg/" target="_blank">البيانات المفتوحة المصرية</a></li>
+        <li><a href="https://www.mof.gov.eg/" target="_blank">وزارة المالية - التقارير والإحصائيات</a></li>
+        <li><a href="https://www.capmas.gov.eg/" target="_blank">الجهاز المركزي للتعبئة العامة والإحصاء</a></li>
+        <li><a href="https://www.fra.gov.eg/" target="_blank">الهيئة العامة للرقابة المالية</a></li>
+    </ul>
+
+    <h3>8.2 أوراق بحثية مرجعية</h3>
+    <ul>
+        <li>"Machine Learning for Tax Evasion Detection" - مراجعة الأدبيات</li>
+        <li>"AI in Public Financial Management" - IMF/World Bank papers</li>
+        <li>"Anomaly Detection in Government Spending" - دراسات حالة</li>
+    </ul>
+
+    <h3>8.3 أدوات ومنصات مقترحة</h3>
+    <table>
+        <thead>
+            <tr><th>الفئة</th><th>الأدوات</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>تجربة النماذج</td><td>MLflow, Weights &amp; Biases, ClearML</td></tr>
+            <tr><td>النشر</td><td>Docker, Kubernetes, BentoML, Seldon</td></tr>
+            <tr><td>المراقبة</td><td>Prometheus, Grafana, Evidently AI</td></tr>
+            <tr><td>التطوير</td><td>VS Code, JupyterLab, Git, GitHub Actions</td></tr>
+            <tr><td>التصور</td><td>Streamlit, Gradio, Plotly, Tableau Public</td></tr>
+        </tbody>
+    </table>
+
+    <h2>9. نصائح للنجاح</h2>
+
+    <h3>✅ افعل</h3>
+    <ul>
+        <li>ركز على <strong>مشكلة واحدة محددة</strong> بدلاً من حل كل شيء</li>
+        <li>استخدم <strong>بيانات حقيقية أو واقعية</strong> قدر الإمكان</li>
+        <li>وثق <strong>كل تجاربك</strong> - الفاشلة منها أيضاً</li>
+        <li>اجعل الحل <strong>قابلاً للتفسير</strong> (Explainable AI) - مهم للقطاع الحكومي</li>
+        <li>فكر في <strong>الخصوصية والأمان</strong> من اليوم الأول</li>
+        <li>اختبر الحل مع <strong>بيانات لم يرها النموذج من قبل</strong></li>
+    </ul>
+
+    <h3>❌ لا تفعل</h3>
+    <ul>
+        <li>لا تستخدم نماذج معقدة دون مبرر (ابدأ بـ Baseline بسيط)</li>
+        <li>لا تهمل <strong>جودة البيانات</strong> - "Garbage In, Garbage Out"</li>
+        <li>لا تترك التوثيق والعرض للنهاية</li>
+        <li>لا تتجاهل <strong>المتطلبات التنظيمية</strong> للقطاع المالي المصري</li>
+        <li>لا تبالغ في الوعود - كن واقعياً في ما يمكن تحقيقه</li>
+    </ul>
+
+    <h2>10. جدول زمني نموذجي (5 أسابيع)</h2>
+    <table>
+        <thead>
+            <tr><th>الأسبوع</th><th>الأنشطة الرئيسية</th><th>المخرجات</th></tr>
+        </thead>
+        <tbody>
+            <tr><td><strong>1</strong></td><td>بحث، تخطيط، جمع بيانات، EDA</td><td>Project Plan, Data Report, Problem Definition</td></tr>
+            <tr><td><strong>2</strong></td><td>معالجة بيانات، Baseline Models، Feature Engineering</td><td>Clean Dataset, Baseline Results, Feature Store</td></tr>
+            <tr><td><strong>3</strong></td><td>تطوير نماذج متقدمة، Hyperparameter Tuning، Explainability</td><td>Best Model, Evaluation Report, SHAP/LIME Analysis</td></tr>
+            <tr><td><strong>4</strong></td><td>API، Docker، UI، Integration Testing، Optimization</td><td>Working API, Docker Image, Demo UI, Test Reports</td></tr>
+            <tr><td><strong>5</strong></td><td>توثيق، Pitch Deck، فيديو، مراجعة نهائية، تسليم</td><td><strong>جميع التسليمات النهائية</strong></td></tr>
+        </tbody>
+    </table>
+
+    <h2>11. قائمة التحقق النهائية (Final Checklist)</h2>
+
+    <h3>الكود والتقنية</h3>
+    <ul>
+        <li><span class="checkbox"></span> كود نظيف، موثق، يتبع أفضل الممارسات (PEP8, Type Hints)</li>
+        <li><span class="checkbox"></span> اختبارات وحدة وتكامل (Coverage &gt; 80%)</li>
+        <li><span class="checkbox"></span> Dockerfile يعمل محلياً وعلى السحابة</li>
+        <li><span class="checkbox"></span> API موثقة بـ Swagger/OpenAPI</li>
+        <li><span class="checkbox"></span> ملف requirements.txt / pyproject.toml محدث</li>
+        <li><span class="checkbox"></span> نموذج مدرب محفوظ بنسخة (Versioned)</li>
+    </ul>
+
+    <h3>التوثيق</h3>
+    <ul>
+        <li><span class="checkbox"></span> README شامل: مشكلة، حل، طريقة تشغيل، أمثلة</li>
+        <li><span class="checkbox"></span> Architecture Diagram (نظام، بيانات، نموذج)</li>
+        <li><span class="checkbox"></span> Data Dictionary و Data Lineage</li>
+        <li><span class="checkbox"></span> Model Card (أداء، قيود، تحيزات، استخدام مقصود)</li>
+        <li><span class="checkbox"></span> API Documentation مع أمثلة طلب/استجابة</li>
+    </ul>
+
+    <h3>العرض</h3>
+    <ul>
+        <li><span class="checkbox"></span> Pitch Deck: 10-15 شريحة (مشكلة، حل، تأثير، فريق، خطوات تالية)</li>
+        <li><span class="checkbox"></span> فيديو 3-5 دقائق: Demo + شرح تقني مبسط</li>
+        <li><span class="checkbox"></span> Demo حي جاهز للجنة التحكيم</li>
+        <li><span class="checkbox"></span> إجابات معدة للأسئلة المتوقعة</li>
+    </ul>
+
+    <h3>الامتثال</h3>
+    <ul>
+        <li><span class="checkbox"></span> لا توجد بيانات حساسة حقيقية في الكود</li>
+        <li><span class="checkbox"></span> تراخيص مكتبات مفتوحة المصدر متوافقة</li>
+        <li><span class="checkbox"></span> الالتزام بقانون حماية البيانات المصري</li>
+        <li><span class="checkbox"></span> عدم انتهاك حقوق ملكية فكرية</li>
+    </ul>
+
+    <h2>12. جهات الاتصال والدعم</h2>
+    <ul>
+        <li><strong>الموقع الرسمي</strong>: <a href="https://impacthackathon.itida.gov.eg" target="_blank">https://impacthackathon.itida.gov.eg</a></li>
+        <li><strong>الاستفسارات التقنية</strong>: راجع صفحة FAQ على الموقع</li>
+        <li><strong>قناة التواصل</strong>: Discord/Slack الخاص بالهاكاثون (سيتم تزويدكم بها بعد التسجيل)</li>
+        <li><strong>المرشدين (Mentors)</strong>: سيتم تعيين مرشدين ذوي خبرة في المجال المالي والتقني</li>
+    </ul>
+
+    <h2>13. نموذج خطة مشروع سريع (One-Pager)</h2>
+    <pre>اسم المشروع: _________________________________________
+الفريق: _______________________________________________
+المشكلة المحددة: ______________________________________
+_______________________________________________________
+الحل المقترح: _________________________________________
+_______________________________________________________
+البيانات المطلوبة: ____________________________________
+_______________________________________________________
+التقنيات الرئيسية: ___________________________________
+المخرجات المتوقعة: ____________________________________
+المخاطر الرئيسية: ____________________________________
+خطة التخفيف: ________________________________________
+الميزانية التقريبية (ساعات/أيام): ____________________</pre>
+
+    <hr>
+
+    <blockquote>
+        <strong>ملاحظة هامة:</strong> تم إعداد هذا الدليل بناءً على المعايير العامة لهاكاثونات ITIDA ومسار الذكاء الاصطناعي في المالية العامة. يرجى مراجعة الموقع الرسمي والتعليمات النهائية من المنظمين للحصول على أحدث المتطلبات والتحديثات.
+    </blockquote>
+
+    <div class="footer">
+        <p>تم إعداد هذا الدليل بناءً على المعايير العامة لهاكاثونات ITIDA</p>
+        <p>آخر تحديث: ديسمبر 2024 | الإصدار: 1.0</p>
+    </div>
+</body>
+</html>
